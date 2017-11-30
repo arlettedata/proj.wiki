@@ -7,10 +7,10 @@ Throughout the years, the name changed from parse.exe to xml2csv.exe to proj tod
 **proj** takes hierarchical data contained in the input files and "projects" the data onto a flat CSV files for immediate reading on the command line, or as a source to another analytics tool.
 
 Using other people's tools usually entails: 
-1.) hearing the author wax and gloat and look for validation
-2.) dealing with broken behavior
-3.) learning and adopting someone else's mental model of working with data
-4.) bad documentation, perhaps being either too sparse or too convoluted
+1. hearing the author wax and gloat and look 1. for validation
+2. dealing with broken behavior
+3. learning and adopting someone else's mental model of working with data
+4. bad documentation, perhaps being either too sparse or too convoluted
 
 I will do my upmost to not wax and gloat and look for validation.  The real purpose of this document is to be an effort an *a* tool to deal with the possibility that someone else might use it, along with the side benefit of educating potential clients of employers of what I do.
 
@@ -70,11 +70,11 @@ The drawback to this is that `p` needs to be discovered before q, and because th
 
 So summing up, **proj** is a tool with a strictly command-line interface that:
 
-1.) accepts four different formats: XML, JSON, CSV, and log files (with embedded JSON)
-2.) reads the data with O(1) space, except for aggregations which is on the order of the domain of the chosen dimensions
-3.) outputs computed columns using built-in operators and functions (e.g. +, string length, etc).
-4.) has the usual aggregations: `sum`, `avg`, `count`, ...
-5.) has SQL-like query operators, such as `distinct`, `sort`, `where`, `join`, and `pivot`.  Grouping, i.e. slicing, is inherent when using aggregations: they are the "non-aggregate paths".
+1. accepts four different formats: XML, JSON, CSV, and log files (with embedded JSON)
+2. reads the data with O(1) space, except for aggregations which is on the order of the domain of the chosen dimensions
+3. outputs computed columns using built-in operators and functions (e.g. +, string length, etc).
+4. has the usual aggregations: `sum`, `avg`, `count`, ...
+5. has SQL-like query operators, such as `distinct`, `sort`, `where`, `join`, and `pivot`.  Grouping, i.e. slicing, is inherent when using aggregations: they are the "non-aggregate paths".
 
 Lately, I have been paying down the huge test debt, and getting close: just join, pivots, and all the negative (error-generating) test cases to go!  
 
