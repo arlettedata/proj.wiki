@@ -1,4 +1,6 @@
-Welcome to the initial commit of **proj**.  This has been an off-and-on labor of mine for over 12 years, starting with a need to process 100's of GB of XML data--over and over again until my eyeballs popped--looking for "signal data" upon which I can come up with ideas to write a thesis (and "perish" otherwise, of course).  
+Welcome to the initial commit of **proj**.  
+
+This has been an off-and-on labor of mine for over 12 years, starting with a need to process 100's of GB of XML data--over and over again until my eyeballs popped--looking for "signal data" upon which I can come up with ideas to write a thesis (and "perish" otherwise, of course).  
 
 Throughout the years, the name changed from parse.exe to xml2csv.exe to proj today.  It takes XML, JSON, log files (of the log4j variety), and CSV files as input, and outputs CSVs.
 
@@ -77,6 +79,7 @@ So summing up, **proj** is a tool with a strictly command-line interface that:
 Thank you for reading!
 
 Brian Kramer
+
 Arlette Data Consulting
 
 
