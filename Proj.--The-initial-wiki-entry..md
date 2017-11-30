@@ -76,6 +76,10 @@ So summing up, **proj** is a tool with a strictly command-line interface that:
 4.) has the usual aggregations: `sum`, `avg`, `count`, ...
 5.) has SQL-like query operators, such as `distinct`, `sort`, `where`, `join`, and `pivot`.  Grouping, i.e. slicing, is inherent when using aggregations: they are the "non-aggregate paths".
 
+Lately, I have been paying down the huge test debt, and getting close: just join, pivots, and all the negative (error-generating) test cases to go!  
+
+No documentation yet.  Just source code and this wiki entry.  Sorry for that! 
+
 Thank you for reading!
 
 Brian Kramer
