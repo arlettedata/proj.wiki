@@ -7,7 +7,7 @@ Throughout the years, the name changed from parse.exe to xml2csv.exe to proj tod
 **proj** takes hierarchical data contained in the input files and "projects" the data onto a flat CSV files for immediate reading on the command line, or as a source to another analytics tool.
 
 Using other people's tools usually entails: 
-1. hearing the author wax and gloat and look 1. for validation
+1. hearing the author wax and gloat 
 2. dealing with broken behavior
 3. learning and adopting someone else's mental model of working with data
 4. bad documentation, perhaps being either too sparse or too convoluted
