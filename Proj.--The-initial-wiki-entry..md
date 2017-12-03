@@ -18,7 +18,9 @@ I had happily open-sourced this code a few years ago to mitigate a legal concern
 
 History/motivation/scope/etc:
 
-Working with data is cluttered with tools.  Why should I add to that clutter?  My best answer, for proj, is that it is aims to the least cognitively frictional. There are excellent libraries out there for the processing of text data, and there are a lot of people who would enjoy coding against these libraries. I ripped out the API-ish stuff out of it, though, and am now maintaining the tool for command-line use only, out of the theme of providing adhoc queries on text files "without leaving the command line."
+Working with data is cluttered with tools.  Why should I add to that clutter?  My best answer, for proj, is that it is aims to the least cognitively frictional. There are excellent libraries out there for the processing of text data, and there are data and ETL scenarios that require actual coding.  
+
+As for **proj**, it is meant to be a coding-free experience, allowing one to get data from text files on-the-fly, "without leaving the command line."
 
 XML and JSON are semi-structured.  They are also relational, given the various 1:M relationships are represented with them.  When I wrote "xmlparse.exe" I found myself creating tons of relationships merely by adding-on and wrapping existing results with more inputs and output information. To facilitate my work pattern of "run a bunch of code now, ask questions later" I generated lots and lots of data with only about 5% of it actually important for any ad hoc query I would make *after* the computationally expensive activity of gathering the data.
 
