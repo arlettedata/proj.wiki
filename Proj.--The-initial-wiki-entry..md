@@ -12,11 +12,9 @@ Using other people's tools usually entails:
 3. learning and adopting someone else's mental model of working with data
 4. bad documentation, perhaps being either too sparse or too convoluted
 
-I will do my upmost to not wax and gloat and look for validation.  The real purpose of this document is to be an effort an *a* tool to deal with the possibility that someone else might use it, along with the side benefit of educating potential clients of employers of what I do.
+I will do my upmost to not wax and gloat.  The real purpose of this document is to be an effort an *a* tool to deal with the possibility that someone else might use it, along with the side benefit of educating potential clients of employers of what I do.
 
 I had happily open-sourced this code a few years ago to mitigate a legal concern with a company but I withheld actually making it open (i.e. put it on github) until now precisely because of the issues 2 through 4.  Like anyone else, I love to see people become more productive as a result of my own efforts, but getting from point A to point B requires a lot of groundwork.  I am not sure how far I will get.
-
-Meanwhile, I respect your time, and I respect your mental map of your software world and how you want to work with data.
 
 History/motivation/scope/etc:
 
